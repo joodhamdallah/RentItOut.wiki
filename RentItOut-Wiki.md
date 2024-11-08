@@ -72,8 +72,7 @@ validators.js
 ---
 
 ## API Documentation
-To explore and test the API endpoints, you can use [Postman](https://documenter.getpostman.com/view/37751725/2sAY52begC). Import the Postman collection from the repository to get started.
-
+For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). 
 ---
 
 ## UML Diagram
