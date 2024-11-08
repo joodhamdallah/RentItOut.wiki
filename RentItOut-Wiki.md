@@ -38,16 +38,16 @@ Here’s an overview of the directory structure we used for RentItOut:
      The seed.js file populates the database with initial data, which is helpful for testing or setting up sample data. It includes predefined entries 
      for roles, users, categories, and items, among other entities, allowing you to quickly prepare a functioning database with realistic data.
 
-     **droptables.js**
-     droptables.js drops all tables from the database, ensuring a clean slate. This is especially useful during development when you need to reset the 
+     **dropTables.js**
+     this drops all tables from the database, ensuring a clean slate. This is especially useful during development when you need to reset the 
      database structure without retaining previous data.
  
-     **clearrecords.js**
+     **clearRecords.js**
      This script is responsible for clearing records from all tables without dropping the tables themselves. It’s useful for situations where you want to 
      retain the structure but remove all data, allowing for quick resets without affecting schema design.
 
 - **models**
-This folder holds the data models that represent different entities in our database. Each model is defined using Sequelize ORM to simplify database operations and enforce schema consistency. Key models include User, Item, Category, Rental, Review, and ReturningItem.
+This folder contains data models representing different entities in our database. Each model is defined using basic SQL queries, directly interfacing with the MySQL database to perform operations like retrieval, creation, updating, and deletion .. etc. This approach provides control over database queries without the abstraction layer of an ORM.
 
 - **controllers**
 Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller aligns with a specific model or feature in the application:
@@ -57,15 +57,39 @@ ItemController: Handles item creation, updating, listing, and deletion.
 RentalController: Manages rental processes, including creating and updating rentals.
 CategoryController: Organizes items into specific categories for easy filtering.
 ReturningItemController: Handles the returning process, calculating charges and refunds.
+DiscountController: Manages discount codes and promotional offers by allowing the creation, deletion, and updating of discounts (e.g., percentage, description), as well as retrieving discount details by ID or listing all discounts.
+Applies discounts to rentals or user purchases.
+FeedbackController
+Description: Handles feedback and reviews submitted by users.
+Facilitates the creation of feedback on rented items.
+Retrieves all feedback for an item or a specific user.
+Allows users to update or delete their feedback.
+Aggregates feedback to display ratings or reviews.
+BillController
+Description: Manages billing information and payment processes.
+Handles the creation of bills for rentals.
+Manages the payment status for each bill.
+Supports retrieval of billing history for users.
+Facilitates the cancellation of unprocessed bills.
+ProfitController
+Description: Manages the platform’s profit tracking and financial reports.
+Tracks and generates reports on platform revenue.
+Manages and displays profits related to rented items and fees.
+Supports financial breakdowns by item or category.
+Provides profit summaries and historical data.
+PaymentController
+Description: Handles payment processing and transactions.
+Manages the creation and processing of payment transactions.
+Facilitates payment confirmation and receipt generation.
+Updates the payment status based on successful or failed transactions.
+Retrieves payment history for users or rentals.
 
 -**routes**
 The routes folder defines HTTP endpoints and links each to a specific controller method. Routes provide the entry points for API calls, directing requests to the correct functionality based on the URL and HTTP method.
 
 - **middleware**
-This folder contains middleware functions that are used to manage authentication, logging, or other request-specific tasks. For example:
+This folder contains middleware function that are used to manage authentication For example: authMiddleware.js: Validates user tokens and permissions.
 
-auth.js: Validates user sessions and permissions.
-logger.js: Logs request data for monitoring and debugging.
 public
 Public hosts static assets like CSS, JavaScript, and images. While RentItOut focuses on backend development, static files may still be served to enhance API documentation or provide user guides.
 
