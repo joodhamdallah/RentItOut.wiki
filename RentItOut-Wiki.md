@@ -1,10 +1,10 @@
 ---
 
-### **Welcome to the RentItOut Wiki!**
+# **Welcome to the RentItOut Wiki!**
 
 ---
 
-### **Introduction**
+# **Introduction**
 
 Our main goal for this project was to create a robust and scalable backend for **RentItOut**, a platform where users can rent out everyday items they own but rarely use. We aimed to design a well-structured application that is both reliable and easy to extend, following organized design patterns and best practices.
 
@@ -24,7 +24,7 @@ Here’s an overview of the directory structure we used for RentItOut:
 
 ![image](https://github.com/user-attachments/assets/b65efbd4-b5bc-449b-b026-ea909e857bf2)
 
-The # **config** folder contains essential configuration files that establish connections, manage database setup, and control environment settings. These configurations are crucial for the smooth functioning of the RentItOut platform, especially in ensuring reliable database interactions and flexible environment handling. Here’s an overview of each file:
+# The **config** folder contains essential configuration files that establish connections, manage database setup, and control environment settings. These configurations are crucial for the smooth functioning of the RentItOut platform, especially in ensuring reliable database interactions and flexible environment handling. Here’s an overview of each file:
 
  -- **database.js**
      This file is responsible for defining the MySQL database connection settings and establishing a connection to the database. We utilize mysql2 as our 
@@ -46,10 +46,10 @@ The # **config** folder contains essential configuration files that establish co
    This script is responsible for clearing records from all tables without dropping the tables themselves. It’s useful for situations where you want to 
    retain the structure but remove all data, allowing for quick resets without affecting schema design.
 
-## models
+# models
 This folder holds the data models that represent different entities in our database. Each model is defined using Sequelize ORM to simplify database operations and enforce schema consistency. Key models include User, Item, Category, Rental, Review, and ReturningItem.
 
-## controllers
+# controllers
 Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller aligns with a specific model or feature in the application:
 
 UserController: Manages user account actions, authentication, and profile updates.
