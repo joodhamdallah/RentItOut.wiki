@@ -49,40 +49,11 @@ Here’s an overview of the directory structure we used for RentItOut:
 - **models**
 This folder contains data models representing different entities in our database. Each model is defined using basic SQL queries, directly interfacing with the MySQL database to perform operations like retrieval, creation, updating, and deletion .. etc. This approach provides control over database queries without the abstraction layer of an ORM.
 
-- **controllers**
-Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller aligns with a specific model or feature in the application:
+**controllers**  
+Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller corresponds to a specific model or feature in the application, managing the business logic and communication between the model and the view, ensuring that the application functions efficiently and effectively.
 
-UserController: Manages user account actions, authentication, and profile updates.
-ItemController: Handles item creation, updating, listing, and deletion.
-RentalController: Manages rental processes, including creating and updating rentals.
-CategoryController: Organizes items into specific categories for easy filtering.
-ReturningItemController: Handles the returning process, calculating charges and refunds.
-DiscountController: Manages discount codes and promotional offers by allowing the creation, deletion, and updating of discounts (e.g., percentage, description), as well as retrieving discount details by ID or listing all discounts.
-Applies discounts to rentals or user purchases.
-FeedbackController
-Description: Handles feedback and reviews submitted by users.
-Facilitates the creation of feedback on rented items.
-Retrieves all feedback for an item or a specific user.
-Allows users to update or delete their feedback.
-Aggregates feedback to display ratings or reviews.
-BillController
-Description: Manages billing information and payment processes.
-Handles the creation of bills for rentals.
-Manages the payment status for each bill.
-Supports retrieval of billing history for users.
-Facilitates the cancellation of unprocessed bills.
-ProfitController
-Description: Manages the platform’s profit tracking and financial reports.
-Tracks and generates reports on platform revenue.
-Manages and displays profits related to rented items and fees.
-Supports financial breakdowns by item or category.
-Provides profit summaries and historical data.
-PaymentController
-Description: Handles payment processing and transactions.
-Manages the creation and processing of payment transactions.
-Facilitates payment confirmation and receipt generation.
-Updates the payment status based on successful or failed transactions.
-Retrieves payment history for users or rentals.
+**services**  
+The services folder contains the business logic layer of the application. It acts as an intermediary between the controllers and the models, handling complex operations and ensuring that data is processed and manipulated correctly. Services help keep controllers lightweight by separating concerns, making the code more modular, reusable, and easier to maintain.
 
 -**routes**
 The routes folder defines HTTP endpoints and links each to a specific controller method. Routes provide the entry points for API calls, directing requests to the correct functionality based on the URL and HTTP method.
@@ -90,8 +61,9 @@ The routes folder defines HTTP endpoints and links each to a specific controller
 - **middleware**
 This folder contains middleware function that are used to manage authentication For example: authMiddleware.js: Validates user tokens and permissions.
 
-public
-Public hosts static assets like CSS, JavaScript, and images. While RentItOut focuses on backend development, static files may still be served to enhance API documentation or provide user guides.
-
 - **utils**
-Utility modules used across the application, including helper functions for date calculations, error handling, or data formatting.
+Utility modules used across the application, including helper functions for date calculations, error handling, or data formatting foe example : 
+sendEmail.js 
+validators.js
+
+
