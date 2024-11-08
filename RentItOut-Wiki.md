@@ -49,10 +49,10 @@ Here’s an overview of the directory structure we used for RentItOut:
 - **models**
 This folder contains data models representing different entities in our database. Each model is defined using basic SQL queries, directly interfacing with the MySQL database to perform operations like retrieval, creation, updating, and deletion .. etc. This approach provides control over database queries without the abstraction layer of an ORM.
 
-**controllers**  
+- **controllers**  
 Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller corresponds to a specific model or feature in the application, managing the business logic and communication between the model and the view, ensuring that the application functions efficiently and effectively.
 
-**services**  
+- **services**  
 The services folder contains the business logic layer of the application. It acts as an intermediary between the controllers and the models, handling complex operations and ensuring that data is processed and manipulated correctly. Services help keep controllers lightweight by separating concerns, making the code more modular, reusable, and easier to maintain.
 
 -**routes**
