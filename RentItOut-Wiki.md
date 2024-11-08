@@ -1,10 +1,10 @@
 ---
 
-# **Welcome to the RentItOut Wiki!**
+## **Welcome to the RentItOut Wiki!**
 
 ---
 
-# **Introduction**
+## **Introduction**
 
 Our main goal for this project was to create a robust and scalable backend for **RentItOut**, a platform where users can rent out everyday items they own but rarely use. We aimed to design a well-structured application that is both reliable and easy to extend, following organized design patterns and best practices.
 
@@ -19,7 +19,7 @@ In addition, **RentItOut** relies on **RESTful APIs** to enable efficient commun
 
 ---
 
-### **File Structure**
+## **File Structure**
 Here’s an overview of the directory structure we used for RentItOut:
 
 ![image](https://github.com/user-attachments/assets/b65efbd4-b5bc-449b-b026-ea909e857bf2)
