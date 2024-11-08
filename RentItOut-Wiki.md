@@ -55,7 +55,7 @@ Controllers are responsible for handling requests, processing data, and sending 
 - **services**  
 The services folder contains the business logic layer of the application. It acts as an intermediary between the controllers and the models, handling complex operations and ensuring that data is processed and manipulated correctly. Services help keep controllers lightweight by separating concerns, making the code more modular, reusable, and easier to maintain.
 
--**routes**
+- **routes**
 The routes folder defines HTTP endpoints and links each to a specific controller method. Routes provide the entry points for API calls, directing requests to the correct functionality based on the URL and HTTP method.
 
 - **middleware**
