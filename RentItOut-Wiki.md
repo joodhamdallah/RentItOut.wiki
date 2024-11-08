@@ -61,6 +61,9 @@ The routes folder defines HTTP endpoints and links each to a specific controller
 - **middleware**
 This folder contains middleware function that are used to manage authentication For example: authMiddleware.js: Validates user tokens and permissions.
 
+- **images**  
+The images folder stores visual assets used throughout the application. This includes the logo for email communications and other images such as the project readme visuals, which help enhance the presentation and branding of the application in both the user interface and documentation.
+
 - **utils**
 Utility modules used across the application, including helper functions for date calculations, error handling, or data formatting foe example : 
 sendEmail.js 
