@@ -58,6 +58,8 @@ The services folder contains the business logic layer of the application. It act
 - **routes**
 The routes folder defines HTTP endpoints and links each to a specific controller method. Routes provide the entry points for API calls, directing requests to the correct functionality based on the URL and HTTP method.
 
+- **.gitignore**: specifies files and directories that Git should ignore, preventing them from being added to the repository for example: node_modules.
+
 - **middleware**
 This folder contains middleware function that are used to manage authentication For example: authMiddleware.js: Validates user tokens and permissions.
 
@@ -68,6 +70,10 @@ The images folder stores visual assets used throughout the application. This inc
 Utility modules used across the application, including helper functions for date calculations, error handling, or data formatting foe example : 
 sendEmail.js 
 validators.js
+
+- **.env**: Used to store sensitive information and configuration variables required by the application, such as database credentials, API keys, and other environment-specific settings. This file is excluded from version control for security.
+
+- **api.js**: The main entry point of the application, where the Express server is set up, middleware is applied, and routes are initialized.
 
 ---
 
