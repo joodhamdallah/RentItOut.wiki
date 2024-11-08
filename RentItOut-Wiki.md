@@ -72,6 +72,7 @@ validators.js
 ---
 
 ## API Documentation
+
 For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). 
 ---
 
