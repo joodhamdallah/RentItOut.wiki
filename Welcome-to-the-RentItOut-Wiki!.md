@@ -1,0 +1,3 @@
+#  Welcome to the RentItOut wiki!
+## Introduction
+Our main goal for this project was to create a robust and scalable backend for RentItOut, a platform where users can rent out everyday items. By following well-organized design patterns and best practices, we aimed to make the application both reliable and easy to extend. The Model-View-Controller (MVC) architectural pattern underpins our codebase, ensuring clear separation of concerns between data management, business logic, and user interaction.
