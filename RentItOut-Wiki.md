@@ -46,10 +46,10 @@ Here’s an overview of the directory structure we used for RentItOut:
      This script is responsible for clearing records from all tables without dropping the tables themselves. It’s useful for situations where you want to 
      retain the structure but remove all data, allowing for quick resets without affecting schema design.
 
-- models
+- **models**
 This folder holds the data models that represent different entities in our database. Each model is defined using Sequelize ORM to simplify database operations and enforce schema consistency. Key models include User, Item, Category, Rental, Review, and ReturningItem.
 
-- controllers
+- **controllers**
 Controllers are responsible for handling requests, processing data, and sending appropriate responses. Each controller aligns with a specific model or feature in the application:
 
 UserController: Manages user account actions, authentication, and profile updates.
@@ -58,10 +58,10 @@ RentalController: Manages rental processes, including creating and updating rent
 CategoryController: Organizes items into specific categories for easy filtering.
 ReturningItemController: Handles the returning process, calculating charges and refunds.
 
--routes
+-**routes**
 The routes folder defines HTTP endpoints and links each to a specific controller method. Routes provide the entry points for API calls, directing requests to the correct functionality based on the URL and HTTP method.
 
-- middleware
+- **middleware**
 This folder contains middleware functions that are used to manage authentication, logging, or other request-specific tasks. For example:
 
 auth.js: Validates user sessions and permissions.
@@ -69,5 +69,5 @@ logger.js: Logs request data for monitoring and debugging.
 public
 Public hosts static assets like CSS, JavaScript, and images. While RentItOut focuses on backend development, static files may still be served to enhance API documentation or provide user guides.
 
-- utils
+- **utils**
 Utility modules used across the application, including helper functions for date calculations, error handling, or data formatting.
