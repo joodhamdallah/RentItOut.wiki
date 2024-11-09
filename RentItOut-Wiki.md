@@ -76,9 +76,23 @@ validators.js
 - **api.js**: The main entry point of the application, where the Express server is set up, middleware is applied, and routes are initialized.
 
 ---
+## **Outputs from System Email Notifications**
+- **Rental Checkout Confirmation**: Sent when a rental transaction is confirmed, outlining the rental item(s), dates, prices per day, quantities, deposit, subtotal, logistics, payment method, user info, and bill details.
+
+![EmailConfirm](https://github.com/user-attachments/assets/7e6626ca-bcac-4f2e-9ac6-4b30a44c3e88)
+![EmailConfirmation](https://github.com/user-attachments/assets/68ac84d8-cac8-4127-8418-c924eb1aa3f1)
+
+- **Return Reminder Notification**: Sent one day before the return date, reminding the user to prepare for returning the rented item(s) and notifying them that additional charges will apply if the items are not returned on time.
+
+![ReturnReminder](https://github.com/user-attachments/assets/28c3f2bd-37c1-4f79-bb5c-72b31547ee58)
+
+---
 
 ## API Documentation
-For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). OR see the swagger after running **node api.js**  [Swagger Docs](http://localhost:3000/api-docs)
+For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). OR see the swagger after running **node api.js**  [Swagger Docs](http://localhost:3000/api-docs).
+Example of the Swagger Documentation interface showing endpoints and their details:
+
+![swagger](https://github.com/user-attachments/assets/4264dae0-b16c-42a3-9eef-ba5853867a19)
 
 ---
 
