@@ -89,7 +89,7 @@ validators.js
 ---
 
 ## API Documentation
-For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). OR see the swagger after running **node api.js**  [Swagger Docs](http://localhost:3000/api-docs).
+For detailed documentation including all endpoints, request/response formats, authentication methods, and examples, please visit the [Postman Docs](https://documenter.getpostman.com/view/37751725/2sAY52begC). OR see the swagger after running **node api.js**  [Swagger Docs](https://app.swaggerhub.com/apis/JOODHAMDALLAH12/RentItOut-Documentation/1.0.0).
 Example of the Swagger Documentation interface showing endpoints and their details:
 
 ![swagger](https://github.com/user-attachments/assets/4264dae0-b16c-42a3-9eef-ba5853867a19)
